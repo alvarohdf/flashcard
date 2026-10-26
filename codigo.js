@@ -251,7 +251,7 @@ function GerarCardsClozeParaBasic(card)
 	}
 
 	// Modo antigo: 1 card por cloze
-	if (!card.includes(CadaCloze1Card))
+	if (card.includes(CadaCloze1Card))
 	{
 		for (i = 0; i < clozes.length; i++)
 		{
