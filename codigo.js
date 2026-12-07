@@ -21,6 +21,7 @@
 const SinalCardJaFeito = ' OK!';
 const SeparadorPerguntaResposta = ';'; // >> = remnote
 const SinalFazerLista = ';';
+const TxtCardsAuto = ' ##';
 const MarcadorCloze = '`';
 const MarcadorSetaNrl = '>>'; //⇒
 const MarcadorParagrafao = '??';
@@ -296,7 +297,7 @@ for (i = 0; i < clozes.length; i++)
     {
         textoResposta += "<br>";
     }
-}		resultado += textoPergunta +
+}		resultado += textoPergunta + TxtCardsAuto +
 			'tempSeparador' +
 			textoResposta + '\n';
 	}
@@ -499,19 +500,19 @@ let tabelaconvertido = '';
     		if (linhaTrim.startsWith('####')) 
 		{
       			H4 = linhaTrim.substring(4).trim();
-			contexto = `${H1} - ${H2} - ${H3} - ${H4} - `;
+		//	contexto = `${H1} - ${H2} - ${H3} - ${H4} - `;
 			contextoParagrafo = '';
 		}
     		else if (linhaTrim.startsWith('###')) 
 		{
       			H3 = linhaTrim.substring(3).trim();
-     			contexto = `${H1} - ${H2} - ${H3} - `;
+     //			contexto = `${H1} - ${H2} - ${H3} - `;
 			contextoParagrafo = '';
     		}
 		else if (linhaTrim.startsWith('##')) 
 		{
 			H2 = linhaTrim.substring(2).trim();
-			contexto = `${H1} - ${H2} - `;
+	//		contexto = `${H1} - ${H2} - `;
 			contextoParagrafo = '';
     		}
     		else if (linhaTrim.startsWith('# ')) 
@@ -525,7 +526,7 @@ let tabelaconvertido = '';
 				{
 					H1 = linhaTrim.substring(2).trim();
 				} 
-				contexto = `${H1} - `;			
+			//	contexto = `${H1} - `;			
 		}
 		else if (linhaTrim.startsWith('ARQ '))
 		{
