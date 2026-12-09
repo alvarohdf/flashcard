@@ -269,7 +269,7 @@ function GerarCardsClozeParaBasic(card)
 					textoPergunta = textoPergunta.replace(alvo, '...');
 			}
 
-			resultado += textoPergunta +
+			resultado += textoPergunta + TxtCardsAuto +
 				'tempSeparador' +
 				textoResposta + '\n';
 		}
