@@ -21,7 +21,7 @@
 const SinalCardJaFeito = ' ok';
 const SeparadorPerguntaResposta = ';'; // >> = remnote
 const SinalFazerLista = ';';
-const TxtCardsAuto = ' ++';
+const TxtCardsAuto = '';
 const MarcadorCloze = '`';
 const MarcadorSetaNrl = '>>'; //⇒
 const MarcadorParagrafao = '??';
