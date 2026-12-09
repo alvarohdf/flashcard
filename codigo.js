@@ -18,10 +18,10 @@
 //- Síndrome de choque da dengue (DHF/DSS) - agora é dengue grave.
 
 // CONSTANTES
-const SinalCardJaFeito = ' OK!';
+const SinalCardJaFeito = ' ok';
 const SeparadorPerguntaResposta = ';'; // >> = remnote
 const SinalFazerLista = ';';
-const TxtCardsAuto = ' ##';
+const TxtCardsAuto = ' ++';
 const MarcadorCloze = '`';
 const MarcadorSetaNrl = '>>'; //⇒
 const MarcadorParagrafao = '??';
@@ -297,7 +297,8 @@ for (i = 0; i < clozes.length; i++)
     {
         textoResposta += "<br>";
     }
-}		resultado += textoPergunta + TxtCardsAuto +
+}		
+		resultado += textoPergunta + TxtCardsAuto +
 			'tempSeparador' +
 			textoResposta + '\n';
 	}
